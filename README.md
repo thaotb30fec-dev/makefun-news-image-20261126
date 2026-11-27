@@ -1,5 +1,9 @@
 # The World Today — Thursday 26 November 2026
 
+[![make.fun](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/thaotb30fec-dev/makefun-news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/thaotb30fec-dev/makefun-news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126)
+
 A make.fun `news-image-20261126` entry: one image that sums up the world's
 news of Thursday 26 November 2026, laid out as a newspaper front page.
 
@@ -24,8 +28,9 @@ Around it, the day's other consequential stories, across regions and fields:
   15-day paternity leave; India's cheetah count rises to 62.
 
 All stories are real and were reported on 26 November 2026 (sources: AFP,
-Reuters, BBC, Al Jazeera, Economic Times). The hero scene is drawn, not a
-photograph: a rain-lashed Manhattan skyline with a grounded parade balloon.
+Reuters, BBC, Al Jazeera, Economic Times). The hero is a generated
+photographic image of the storm over Manhattan, composited into the front
+page; masthead, headlines and decks are real text rendered crisply in code.
 
 ## The program
 
